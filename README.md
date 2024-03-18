@@ -1,2 +1,2 @@
 # GA1
-Reamme
+Readme
