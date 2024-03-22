@@ -1,4 +1,4 @@
-#include "genome.h"   
+#include "Genome.h"   
 #include <iostream>   
 using namespace std;  
 
