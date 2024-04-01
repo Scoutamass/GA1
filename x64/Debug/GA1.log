@@ -1,5 +1,8 @@
 ﻿  Genome.cpp
-  main.cpp
-C:\Users\megyesig\source\repos\GA1\main.cpp(6,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
-  Generating Code...
+C:\Users\megyesig\source\repos\GA1\Genome.cpp(36,32): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\megyesig\source\repos\GA1\Genome.cpp(37,34): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\megyesig\source\repos\GA1\Genome.cpp(38,33): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\megyesig\source\repos\GA1\Genome.cpp(100,72): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\megyesig\source\repos\GA1\Genome.cpp(101,74): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\megyesig\source\repos\GA1\Genome.cpp(102,73): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
   GA1.vcxproj -> C:\Users\megyesig\source\repos\GA1\x64\Debug\GA1.exe

@@ -20,7 +20,17 @@ class genome {
 	int get_blue( int index);
 	void print();
 
+	void set_mRate(double);
+	double get_mRate();
+	void mutate_gene(int);
+	void mutate();
+	double calculate_gene_fitness(int, Pixel);
+	double calculate_overall_fitness(Pixel*, int);
+	void set_pixel(int, Pixel);
+	Pixel get_pixel(int);
+
 	private:
 	Pixel* genes;
 	int nGenes;
+	double mRate;
 };

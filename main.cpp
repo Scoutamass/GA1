@@ -12,5 +12,8 @@ int main()
 	myGenome.print();
 	myGenome.set_blue(0, 226);
 	myGenome.print();
+	myGenome.set_mRate(.5);
+	myGenome.mutate();
+	myGenome.print();
 	return 0;
 }
